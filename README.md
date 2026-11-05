@@ -1,16 +1,30 @@
 # Himesh Rupchandani — Portfolio
 
-A responsive, single-page personal portfolio using the Oxblood & Champagne palette.
+An immersive, responsive single-page portfolio built with HTML, CSS, and vanilla JavaScript. It uses the Oxblood, Wine, Antique Gold, and Champagne palette.
 
 ## Run locally
-Open `index.html` in a browser, or run `python -m http.server 8000` and visit http://localhost:8000.
 
-## Add your assets
-- Profile photo: `images/profile.jpg` (use the supplied portrait).
-- Resume: `resume.pdf` (your current PDF).
+Open `index.html` in a browser, or run:
 
-## Integrations and limitations
-- GitHub public profile statistics load from the public GitHub API.
-- LeetCode statistics use a third-party public endpoint and may be unavailable or delayed.
-- Contact form currently prepares an email draft in the visitor's email application; configure a secure email service and verified recipient for direct delivery.
-- Project metrics, private repository URLs, and unverified performance claims are intentionally omitted.
+```bash
+python -m http.server 8000
+```
+
+Then visit http://localhost:8000.
+
+## Included interactions
+
+- Responsive navigation and scroll-reveal sections
+- Horizontally scrollable project cards
+- Animated 3D-style skill keycaps
+- Interactive half-adder logic gate
+- Animated waveform playground (sine, square, triangle)
+
+## Before publishing
+
+- Replace the GitHub avatar image with your preferred portfolio portrait if desired.
+- Add a current resume PDF and link it from the hero.
+- Confirm project details, education dates, and contact destinations.
+- Add a verified email address if you want an email link.
+
+The site is a static frontend. It does not include a backend, analytics, a working contact-form service, or live GitHub/LeetCode statistics.
