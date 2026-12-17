@@ -7,7 +7,7 @@ window.CONTENT = {
   nameLines: ["Himesh", "Rupchandani"],     // the two lines of the big 3D name
   initials: "HR",
   greeting: "Hello, I'm",
-  roles: ["AI/ML Developer", "Data Science Enthusiast", "Problem Solver"],
+  roles: ["AI/ML Developer", "Data Science Enthusiast", "Computer Vision Builder"],
   tagline: "Building Intelligent Solutions. Turning Ideas Into Reality.",
 
   aboutTitle: "About me",
@@ -40,11 +40,11 @@ window.CONTENT = {
   projects: [
     {
       title: "DefectGuard AI",
-      short: "AI-powered defect detection and monitoring system.",
-      desc: "AI-powered defect detection and monitoring system built with AI/ML, Python, Computer Vision and Deep Learning.",
-      tags: ["AI/ML", "Python", "Computer Vision", "Deep Learning"],
-      link: "https://github.com/Himesh-rupchandani/DefectGuard-AI",
-      live: "https://github.com/Himesh-rupchandani/DefectGuard-AI",
+      short: "1st-place hackathon project: AI-assisted steel defect inspection.",
+      desc: "Built with Team DEFECT HUNTERS during the 36-hour ADSC Code Carnival 3.0 national-level hackathon (PS-07) at Atmiya University, Rajkot. DefectGuard combines a YOLOv8 computer-vision workflow with configurable PASS / WARNING / REJECT decisions and a React + FastAPI quality-inspection dashboard. The browser inspection feed is labelled as simulated in the project README; live factory integration remains future scope.",
+      tags: ["1st Place · PS-07", "YOLOv8", "OpenCV", "Python", "FastAPI", "React"],
+      link: "https://github.com/Himesh-rupchandani/DefectGuard",
+      live: "",
       art: "shield"
     },
     {
@@ -53,7 +53,7 @@ window.CONTENT = {
       desc: "AI-based intelligent video surveillance and monitoring platform built with AI, Computer Vision, Backend, Render and Vercel.",
       tags: ["AI", "Computer Vision", "Backend", "Render", "Vercel"],
       link: "https://github.com/Himesh-rupchandani/TRINETRA-AI",
-      live: "https://github.com/Himesh-rupchandani/TRINETRA-AI",
+      live: "",
       art: "camera"
     },
     {
@@ -62,7 +62,7 @@ window.CONTENT = {
       desc: "Computer vision application for detecting plastic waste using object detection with Python, YOLO, Computer Vision and Deep Learning.",
       tags: ["Python", "YOLO", "Computer Vision", "Deep Learning"],
       link: "https://github.com/Himesh-rupchandani/PLASTIC_DETCETION_AI-MODEL",
-      live: "https://github.com/Himesh-rupchandani/PLASTIC_DETCETION_AI-MODEL",
+      live: "",
       art: "leaf"
     },
     {
@@ -71,7 +71,7 @@ window.CONTENT = {
       desc: "Webcam-based hand gesture control for system volume and brightness built with Python, Computer Vision, Hand Tracking and Automation.",
       tags: ["Python", "Computer Vision", "Hand Tracking", "Automation"],
       link: "https://github.com/Himesh-rupchandani/HandGesture-Master-Control",
-      live: "https://github.com/Himesh-rupchandani/HandGesture-Master-Control",
+      live: "",
       art: "hand"
     }
   ],
@@ -89,9 +89,9 @@ window.CONTENT = {
   journey: [
     { year: "2025", kind: "Education", title: "Started B.Tech CSE (AI & DS)", org: "Marwadi University, Gujarat" },
     { year: "2025–26", kind: "Milestone", title: "Developed AI/ML and software projects", org: "Self-driven development" },
-    { year: "2026", kind: "Hackathon", title: "1st Rank – National-Level Hackathon", org: "National-level hackathon" },
-    { year: "2026", kind: "Milestone", title: "212 LeetCode Problems · 210-Day Streak", org: "LeetCode" },
-    { year: "2026", kind: "Contribution", title: "Open-source contributions", org: "Microsoft · Python · Kornia · SciPy" },
+    { year: "2026", kind: "Hackathon", title: "1st Place – DefectGuard AI (PS-07)", org: "ADSC Code Carnival 3.0 · 36-hour national-level hackathon · Atmiya University, Rajkot" },
+    { year: "2026", kind: "Milestone", title: "200+ LeetCode Problems · 200 Days Badge", org: "LeetCode · 2026" },
+    { year: "2026", kind: "Contribution", title: "Open-source contributions", org: "CPython · winget-pkgs (Microsoft) · Kornia · 470+ GitHub commits in 2026" },
     { year: "2026", kind: "Learning", title: "Computer Vision, Data Science, Advanced AI Development", org: "Ongoing" }
   ],
 
