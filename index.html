@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Himesh Rupchandani — 3D Portfolio</title>
+<meta name="description" content="Himesh Rupchandani — AI/ML Developer & Data Science Enthusiast. Step into my 3D developer room: AI-powered defect detection, intelligent video surveillance, plastic detection, hand gesture control, projects, certificates and contact.">
+<meta name="theme-color" content="#0e0e10">
+<meta name="color-scheme" content="dark">
+<style>html,body{background:#0e0e10;color:#edeae4}.topbar,.panels{opacity:0}body:not(.is-loading) .topbar,body:not(.is-loading) .panels,body.fallback .topbar,body.fallback .panels{opacity:1}</style>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Himesh Rupchandani — 3D Portfolio">
+<meta property="og:description" content="AI-powered defect detection, intelligent video surveillance, plastic detection, hand gesture control, projects, certificates and contact.">
+<meta property="og:url" content="https://himesh.sites.tab.bot/">
+<meta property="og:site_name" content="Himesh Rupchandani">
+<meta property="og:image" content="https://himesh.sites.tab.bot/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Himesh Rupchandani's 3D developer room: desk with a 4K monitor showing Privex, an RGB mechanical keyboard, and three framed case-study posters">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Himesh Rupchandani — 3D Portfolio">
+<meta name="twitter:description" content="Step into my 3D developer room: projects, case studies, skills, certificates and contact.">
+<meta name="twitter:image" content="https://himesh.sites.tab.bot/og.jpg">
+<link rel="canonical" href="https://himesh.sites.tab.bot/">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180">
+<link rel="preload" href="fonts/inter-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="modulepreload" href="app.js?v=910">
+<link rel="preload" as="image" href="img/poster-p.jpg" fetchpriority="high">
+<style>#loader{position:fixed;inset:0;z-index:50;background:#0b0b0d}#loader .ld-stage,#ldBg{visibility:hidden}</style>
+<link rel="stylesheet" href="styles.css?v=910">
+</head>
+<body class="is-loading">
+<!-- v9.6: liquid-glass.js adds one refraction lens filter per glass element here (Chromium) -->
+<svg class="svg-defs" id="lgDefs" aria-hidden="true" width="0" height="0"></svg>
+
+<div id="loader" class="loader" role="status" aria-live="polite" aria-label="Loading Himesh Rupchandani's 3D portfolio">
+  <canvas class="ld-bg" id="ldBg" aria-hidden="true"></canvas>
+  <div class="ld-stage" aria-hidden="true">
+    <div class="ld-orbit">
+      <svg class="ld-ring" viewBox="0 0 120 120"><circle class="ld-track" cx="60" cy="60" r="56"/><circle class="ld-prog" id="loaderRing" cx="60" cy="60" r="56" pathLength="100"/></svg>
+      <span class="ld-tip" id="loaderTip"><i></i></span>
+      <img src="img/avatar-256.webp" width="112" height="112" alt="" decoding="async" fetchpriority="high">
+    </div>
+    <p class="ld-name"><span style="--i:0">H</span><span style="--i:1">i</span><span style="--i:2">m</span><span style="--i:3">e</span><span style="--i:4">s</span><span style="--i:5">h</span><span style="--i:6">&nbsp;</span><span style="--i:7">R</span><span style="--i:8">u</span><span style="--i:9">p</span><span style="--i:10">c</span><span style="--i:11">h</span><span style="--i:12">a</span><span style="--i:13">n</span><span style="--i:14">d</span><span style="--i:15">a</span><span style="--i:16">n</span><span style="--i:17">i</span></p>
+    <i class="ld-line"></i>
+    <p class="ld-tag">Artificial Intelligence & Data Science · Marwadi University</p>
+  </div>
+</div>
+
+<canvas id="scene" aria-hidden="true"></canvas>
+<div id="poster" class="poster" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div><div class="grain" aria-hidden="true"></div>
+
+<div class="scroll-progress" aria-hidden="true"><i id="scrollBar"></i></div>
+<div class="tip3d" id="tip3d" role="status" aria-live="polite"></div>
+<header class="topbar">
+  <a class="brand brand-avatar glass" href="#intro" data-go="0" aria-label="Himesh Rupchandani — back to start"><img src="img/avatar-256.webp" width="38" height="38" alt="Himesh Rupchandani" decoding="async"></a>
+  <div class="topbar-right">
+  <button class="sound glass" id="soundBtn" type="button" aria-pressed="true" aria-label="Sound is on. Tap to mute" title="Sound on"><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="strike" aria-hidden="true"></span></button>
+  <nav class="dots glass" aria-label="Sections">
+    <a href="#intro" data-go="0"><span>Intro</span></a>
+    <a href="#about" data-go="1"><span>About</span></a>
+    <a href="#projects" data-go="2"><span>Projects</span></a>
+    <a href="#cases" data-go="3" data-section="cases"><span>Case studies</span></a>
+    <a href="#skills" data-go="3"><span>Skills</span></a>
+    <a href="#lab" data-go="4"><span>Lab</span></a>
+    <a href="#journey" data-go="4" data-section="journey"><span>Journey</span></a>
+    <a href="#certs" data-go="5" data-section="certs"><span>Certificates</span></a>
+    <a href="#contact" data-go="6"><span>Contact</span></a>
+  </nav>
+  </div>
+</header>
+
+<!-- Scroll track: each section is one camera station -->
+<main id="track">
+  <section id="intro" class="stop" aria-labelledby="h-intro"></section>
+  <section id="about" class="stop" aria-labelledby="h-about"></section>
+  <section id="projects" class="stop" aria-labelledby="h-projects"></section>
+  <section id="cases" class="stop" data-section="cases" aria-labelledby="h-cases"></section>
+  <section id="skills" class="stop" aria-labelledby="h-skills"></section>
+  <section id="lab" class="stop" aria-labelledby="h-lab"></section>
+  <section id="journey" class="stop" data-section="journey" aria-labelledby="h-journey"></section>
+  <section id="certs" class="stop" data-section="certs" aria-labelledby="h-certs"></section>
+  <section id="contact" class="stop" aria-labelledby="h-contact"></section>
+</main>
+
+<!-- Overlay panels, one per station; faded in by the camera position -->
+<div class="panels">
+  <div class="panel panel-intro" data-i="0">
+    <div class="glass card">
+      <p class="eyebrow" data-bind="greeting">Hello, I'm</p>
+      <h1 id="h-intro" class="intro-name" data-bind="name">Himesh Rupchandani</h1>
+      <p class="role"><span id="role">Computer Engineering Student</span><i class="caret"></i></p>
+      <p class="lead" data-bind="tagline"></p>
+      <div class="intro-actions" id="introResume"></div>
+    </div>
+    <button class="scroll-hint glass pill" data-go="1" type="button"><span>Scroll to explore</span><i aria-hidden="true"></i></button>
+  </div>
+
+  <div class="panel panel-about" data-i="1">
+    <div class="panel-actions"><p class="play glass pill"><i aria-hidden="true"></i><span data-bind="cradleHint">Pull a ball on the cradle and let go</span></p></div>
+    <div class="glass card">
+      <p class="eyebrow"><span class="num">01</span> · About</p>
+      <h2 id="h-about" data-bind="aboutTitle">About me</h2>
+      <div class="about-text" data-list="about"></div>
+      <ul class="stats" data-list="stats"></ul>
+      <p class="workflow" data-list="workflow"></p>
+    </div>
+  </div>
+
+  <div class="panel panel-projects" data-i="2">
+    <div class="glass card">
+      <div class="proj-head">
+        <p class="eyebrow"><span class="num">02</span> · <span data-bind="projectsTitle">Projects</span> <b id="projCount">01 / 04</b></p>
+        <div class="proj-nav">
+          <button class="glass-btn round" id="projPrev" type="button" aria-label="Previous project">‹</button>
+          <button class="glass-btn round" id="projNext" type="button" aria-label="Next project">›</button>
+        </div>
+      </div>
+      <h2 id="h-projects" class="proj-title">Privex</h2>
+      <p class="proj-desc" id="projDesc"></p>
+      <ul class="tags" id="projTags"></ul>
+      <div class="proj-links" id="projLinks"></div>
+      <p class="hint">Tap the screen or swipe sideways to switch.</p>
+    </div>
+  </div>
+
+  <div class="panel panel-cases" data-i="3" data-section="cases">
+    <div class="glass card">
+      <p class="eyebrow"><span class="num">03</span> · <span data-bind="casesTitle">Case studies</span></p>
+      <h2 id="h-cases" data-bind="casesTitle">Case studies</h2>
+      <p class="lead small" data-bind="casesLead"></p>
+      <ul class="cases" id="casesList"></ul>
+    </div>
+  </div>
+
+  <div class="panel panel-skills" data-i="3">
+    <div class="panel-actions"><p class="play glass pill"><i aria-hidden="true"></i><span data-bind="keysHint">Grab a key and throw it</span></p><button class="glass-btn" id="keysBtn" type="button">Drop the keys</button><button class="glass-btn" id="tiltBtn" type="button" hidden>Enable tilt</button></div>
+    <div class="glass card">
+      <p class="eyebrow"><span class="num">03</span> · Skills</p>
+      <h2 id="h-skills" data-bind="skillsTitle">Skills</h2>
+      <p class="lead small" data-bind="skillsLead"></p>
+      <ul class="legend" data-list="skills"></ul>
+    </div>
+  </div>
+
+  <div class="panel panel-lab" data-i="4">
+    <div class="panel-actions"><p class="play glass pill"><i aria-hidden="true"></i><span>Flip A or B · tap the scope or the atom</span></p></div>
+    <div class="glass card">
+      <p class="eyebrow"><span class="num">04</span> · Lab</p>
+      <h2 id="h-lab">The lab bench</h2>
+      <p class="lead small">The science under the code. Every piece here runs on real logic or real physics.</p>
+      <ul class="lab-list">
+        <li><b>Half adder</b><span>XOR + AND gates: S = A ⊕ B, C = A · B</span><em id="labTruth">A=1 B=0 → S=1 C=0</em></li>
+        <li><b>Oscilloscope</b><span>1 kHz sine, square, then a 3 : 2 Lissajous figure</span></li>
+        <li><b>Carbon atom</b><span>Bohr model: 6 protons, 6 neutrons, electrons 2 + 4</span></li>
+        <li><b>Newton's cradle</b><span>On the desk: momentum and energy conserved</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="panel panel-journey" data-i="4" data-section="journey">
+    <div class="panel-actions"><p class="play glass pill"><i aria-hidden="true"></i><span>Tap a frame to swing it</span></p></div>
+    <div class="glass card">
+      <p class="eyebrow"><span class="num">04</span> · Journey</p>
+      <h2 id="h-journey" data-bind="journeyTitle">Journey</h2>
+      <p class="lead small" data-bind="journeyLead"></p>
+      <ul class="timeline" data-list="journey"></ul>
+    </div>
+  </div>
+
+  <div class="panel panel-certs" data-i="5" data-section="certs">
+    <div class="panel-actions"><p class="play glass pill"><i aria-hidden="true"></i><span>Tap a frame to open it</span></p></div>
+    <div class="glass card">
+      <p class="eyebrow"><span class="num">05</span> · Certificates</p>
+      <h2 id="h-certs" data-bind="certsTitle">Certificates</h2>
+      <p class="lead small" data-bind="certsLead"></p>
+      <ul class="certs" data-list="certs"></ul>
+    </div>
+  </div>
+
+  <div class="panel panel-contact" data-i="6">
+    <div class="glass card">
+      <p class="eyebrow"><span class="num">06</span> · Contact</p>
+      <h2 id="h-contact" data-bind="contactTitle">Let's build something</h2>
+      <p class="lead small" data-bind="contactLead"></p>
+      <ul class="contact" data-list="contact"></ul>
+      <div class="profiles" id="profilesSlot"></div><div id="resumeSlot"></div>
+      <p class="foot" data-bind="footer"></p>
+    </div>
+  </div>
+</div>
+
+<div class="case-view" id="caseView" role="dialog" aria-modal="true" aria-labelledby="caseTitle" hidden>
+  <div class="case-scrim" data-close></div>
+  <article class="case-sheet glass" tabindex="-1">
+    <header class="case-bar">
+      <button class="glass-btn round" type="button" id="casePrev" aria-label="Previous case study">‹</button>
+      <span class="case-count" id="caseCount">1 / 3</span>
+      <button class="glass-btn round" type="button" id="caseNext" aria-label="Next case study">›</button>
+      <button class="glass-btn case-close" type="button" data-close aria-label="Close case study">Close <span aria-hidden="true">✕</span></button>
+    </header>
+    <div class="case-body" id="caseBody"></div>
+  </article>
+</div>
+
+<div class="cursor" aria-hidden="true"></div><div class="cursor-dot" aria-hidden="true"></div>
+<div id="toast" class="toast glass pill" role="status" aria-live="polite"></div>
+
+<noscript><p class="noscript">This 3D portfolio needs JavaScript. Email: rupchandanihimesh69@gmail.com · GitHub: github.com/Himesh-rupchandani · <a href="resume.pdf" download>Download Resume (PDF)</a></p></noscript>
+
+<script src="content.js?v=910"></script>
+<script src="ui.js?v=910"></script>
+<script src="liquid-glass.js?v=910"></script>
+<script type="module" src="app.js?v=910"></script>
+</body>
+<!-- live v9.10 -->
+</html>
