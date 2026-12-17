@@ -32284,15 +32284,16 @@ diffuseColor.rgb *= mix(` + b + ", " + U + ", smoothstep(0.2, 3.4, vWY)) * mix(1
             h.translate(G, F),
             h.scale(K, K),
             h.fillStyle = "#1f1d1b",
-            h.textBaseline = "middle";
+            h.textBaseline = "middle",
+            h.textAlign = "center";
             let B = 44;
             for (h.font = `600 ${B}px Inter`; h.measureText(b.name).width > 270 && B > 22; )
                 B -= 2,
                 h.font = `600 ${B}px Inter`;
-            h.fillText(b.name, 26, 134 * .5 + 10),
+            h.fillText(b.name, 160, 134 * .5 + 10),
             h.font = "500 17px Inter",
             h.fillStyle = "#8a857c",
-            h.fillText(b.g.group.toUpperCase(), 27, 30),
+            h.fillText(b.g.group.toUpperCase(), 160, 30),
             h.restore()
         }
         )
@@ -33144,8 +33145,8 @@ diffuseColor.rgb *= mix(` + b + ", " + U + ", smoothstep(0.2, 3.4, vWY)) * mix(1
           , xe = new L().crossVectors(ee, B).normalize()
           , te = ps || U > 1 ? 6 : 3
           , we = Math.ceil(ci / te)
-          , ke = el * 1.1
-          , Je = tl * 1.4
+          , ke = el * 1.18
+          , Je = tl * 1.67
           , xt = new jn().setFromRotationMatrix(new Vt().makeBasis(ee, xe, B.clone().negate()));
         if (ki.forEach( (Le, tt) => {
             let Ht = Math.floor(tt / te)
