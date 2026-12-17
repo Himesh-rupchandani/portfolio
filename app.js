@@ -30513,7 +30513,7 @@ async function eS() {
         return new xf().loadAsync(b).finally( () => URL.revokeObjectURL(b))
     }
     ).catch( () => null)
-      , R = kn ? 512 : 1024
+      , R = 512
       , T = new tc
       , S = (h, {srgb: b=!1, repeat: U=null, tier: G=R}={}) => T.loadAsync("tex/" + h + "-" + G + ".webp").then(F => (b && (F.colorSpace = vi),
     F.anisotropy = c,
@@ -32874,9 +32874,9 @@ diffuseColor.rgb *= mix(` + b + ", " + U + ", smoothstep(0.2, 3.4, vWY)) * mix(1
     function sp() {
         let h = un.userData.ctx
           , b = 512
-          , U = 1024
-        h.setTransform(2, 0, 0, 2, 0, 0)
-          , G = h.createLinearGradient(0, 0, 0, U);
+          , U = 1024;
+        h.setTransform(2, 0, 0, 2, 0, 0);
+        let G = h.createLinearGradient(0, 0, 0, U);
         G.addColorStop(0, "#26231f"),
         G.addColorStop(1, "#121113"),
         h.fillStyle = G,
