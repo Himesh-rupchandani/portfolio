@@ -372,13 +372,49 @@
   function decode(ctx, ab) {
     return new Promise(function (res, rej) { var p = ctx.decodeAudioData(ab.slice(0), res, rej); if (p && p.then) p.then(res, rej); });
   }
+  // Original procedural ambient soundtrack: warm, low-volume synth pads.
+  // Used automatically when the optional lo-fi audio files are not present.
+  function makeAmbientBuffer(ctx) {
+    var duration = 32, rate = ctx.sampleRate, length = Math.floor(rate * duration);
+    var buffer = ctx.createBuffer(2, length, rate);
+    var chords = [
+      [146.83, 220.00, 277.18, 329.63], // D major 7
+      [123.47, 185.00, 220.00, 293.66], // B minor 7
+      [98.00, 146.83, 196.00, 246.94],  // G major 7
+      [110.00, 164.81, 220.00, 293.66]  // A add 9
+    ];
+    for (var ch = 0; ch < 2; ch++) {
+      var data = buffer.getChannelData(ch);
+      for (var i = 0; i < length; i++) {
+        var t = i / rate, pos = t % 8, section = Math.floor(t / 8);
+        var blend = Math.min(1, pos / 0.65);
+        blend = blend * blend * (3 - 2 * blend);
+        var edge = Math.min(1, t / 1.1, (duration - t) / 1.1);
+        var fade = edge * edge * (3 - 2 * edge), wave = 0;
+        for (var n = 0; n < 4; n++) {
+          var current = chords[section][n], previous = chords[(section + 3) % 4][n];
+          var phase = 2 * Math.PI * current * t, oldPhase = 2 * Math.PI * previous * t;
+          var slow = 0.82 + 0.18 * Math.sin(2 * Math.PI * (0.035 + n * 0.009) * t + n);
+          var nowTone = Math.sin(phase) * 0.72 + Math.sin(phase * 2) * 0.12;
+          var oldTone = Math.sin(oldPhase) * 0.72 + Math.sin(oldPhase * 2) * 0.12;
+          wave += (oldTone * (1 - blend) + nowTone * blend) * slow / (n + 1);
+        }
+        wave += 0.035 * Math.sin(2 * Math.PI * 440 * t + Math.sin(t * 0.17));
+        data[i] = wave * fade * 0.105;
+      }
+    }
+    return buffer;
+  }
   function loadBuffer(ctx) {
     if (bufP) return bufP;
     bufP = fetchBytes().then(function (got) {
-      return decode(ctx, got.bytes).catch(function (err) { // e.g. a browser that lists Opus but cannot decode it here
+      return decode(ctx, got.bytes).catch(function (err) {
         var other = audioUrls()[got.i ? 0 : 1];
-        return fetch(other).then(function (r) { return r.arrayBuffer(); }).then(function (b) { return decode(ctx, b); });
+        return fetch(other).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.arrayBuffer(); }).then(function (b) { return decode(ctx, b); });
       });
+    }).catch(function () {
+      if (window.console) console.info("Using built-in ambient soundtrack; audio files were not found.");
+      return makeAmbientBuffer(ctx);
     });
     bufP.catch(function () { bufP = null; });
     return bufP;
