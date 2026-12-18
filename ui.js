@@ -40,7 +40,6 @@
     var rbtn = '<a class="glass-btn primary" href="' + esc(C.resume) + '" download="Himesh_Rupchandani_Resume.pdf" type="application/pdf">Download Resume (PDF) <span aria-hidden="true">↓</span></a>';
     ["#resumeSlot", "#introResume"].forEach(function (s) { var el = $(s); if (el) el.innerHTML = rbtn; });
   }
-  if (C.profiles && C.profiles.length) { var pr = $("#profilesSlot"); if (pr) pr.innerHTML = C.profiles.map(function (p) { return '<a class="chip" href="' + esc(p.href) + '" target="_blank" rel="noopener">' + esc(p.label) + (p.value ? " · " + esc(p.value) : "") + "</a>"; }).join(""); }
   $$("[data-list]").forEach(function (el) { var k = el.getAttribute("data-list"); if (lists[k] && C[k]) el.innerHTML = lists[k](C[k]); });
   document.title = C.name + " — 3D Portfolio";
 
