@@ -31785,7 +31785,7 @@ diffuseColor.rgb *= mix(` + b + ", " + U + ", smoothstep(0.2, 3.4, vWY)) * mix(1
         let U = _("#151414", .5, .2)
           , G = $;
         Rt.slice(0, 2).forEach( (F, K) => {
-            let B = V(640, 474, z, (et, Le, tt) => {
+            let B = V(640, 360, z, (et, Le, tt) => {
                 et.fillStyle = "#efeae1",
                 et.fillRect(0, 0, Le, tt),
                 et.strokeStyle = "rgba(42,39,36,.16)",
@@ -31809,8 +31809,8 @@ diffuseColor.rgb *= mix(` + b + ", " + U + ", smoothstep(0.2, 3.4, vWY)) * mix(1
                 let im = new Image;
                 im.onload = () => {
                     let ctx = B.userData.ctx;
-                    ctx.clearRect(0, 0, 640, 474);
-                    ctx.drawImage(im, 0, 0, 640, 474);
+                    ctx.clearRect(0, 0, 640, 360);
+                    ctx.drawImage(im, 0, 0, 640, 360);
                     B.needsUpdate = !0;
                 };
                 im.src = F.image;
@@ -31822,10 +31822,10 @@ diffuseColor.rgb *= mix(` + b + ", " + U + ", smoothstep(0.2, 3.4, vWY)) * mix(1
             let te = new $t;
             te.position.y = -.2 - .74 / 2,
             xe.add(te);
-            let we = new dt(N(1 + .08, .74 + .08, .04, .012),U);
+            let we = new dt(N(1.3 + .08, .74 + .08, .04, .012),U);
             we.castShadow = !1,
             te.add(we);
-            let ke = new dt(new kt(1,.74),_("#ffffff", .85, 0, {
+            let ke = new dt(new kt(1.3,.74),_("#ffffff", .85, 0, {
                 map: B
             }));
             ke.position.z = .022,
@@ -31833,11 +31833,11 @@ diffuseColor.rgb *= mix(` + b + ", " + U + ", smoothstep(0.2, 3.4, vWY)) * mix(1
             let Je = new dt(new Jn(.025,10,8),G);
             Je.position.z = .02,
             ee.add(Je);
-            let xt = new Lo(new hn().setFromPoints([new L(0,0,.02), new L(-1 * .38,-.2,.02), new L(0,0,.02), new L(1 * .38,-.2,.02)]),new Ra({
+            let xt = new Lo(new hn().setFromPoints([new L(0,0,.02), new L(-1 * .5,-.2,.02), new L(0,0,.02), new L(1 * .5,-.2,.02)]),new Ra({
                 color: "#8a857c"
             }));
             xe.add(xt);
-            let be = new dt(new kt(1 + .5,.74 + .5),new sn({
+            let be = new dt(new kt(1.8,.74 + .5),new sn({
                 map: St,
                 transparent: !0,
                 depthWrite: !1,
