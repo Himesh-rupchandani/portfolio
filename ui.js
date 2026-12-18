@@ -25,7 +25,7 @@
     stats: function (d) { return d.map(function (s) { return "<li><strong>" + esc(s.value) + "</strong><span>" + esc(s.label) + "</span></li>"; }).join(""); },
     workflow: function (d) { return d.map(function (w) { return "<b>" + esc(w) + "</b>"; }).join("<span aria-hidden=\"true\">→</span>"); },
     journey: function (d) { return d.map(function (j) { return '<li><span class="yr">' + esc(j.year || "") + '</span><div><b>' + esc(j.kind || "") + "</b><strong>" + esc(j.title) + "</strong><span>" + esc(j.org || "") + "</span></div></li>"; }).join(""); },
-    certs: function (d) { return d.map(function (c) { return '<li><a href="' + esc(c.file) + '" target="_blank" rel="noopener"><span class="tx"><b>' + esc(c.issuer) + "</b><strong>" + esc(c.title) + "</strong>" + (c.date ? "<span>" + esc(c.date) + "</span>" : "") + '</span><span class="vw">View <span aria-hidden="true">↗</span></span></a></li>'; }).join(""); },
+    certs: function (d) { return d.map(function (c) { var body = '<span class="tx"><b>' + esc(c.issuer) + "</b><strong>" + esc(c.title) + "</strong>" + (c.date ? "<span>" + esc(c.date) + "</span>" : "") + '</span>'; return '<li>' + (c.file ? '<a href="' + esc(c.file) + '" target="_blank" rel="noopener">' + body + '<span class="vw">View <span aria-hidden="true">↗</span></span></a>' : '<div class="cert-entry">' + body + '<span class="vw">Achievement</span></div>') + '</li>'; }).join(""); },
     skills: function (d) { return d.map(function (g) { return '<li><i></i><div><strong>' + esc(g.group) + "</strong><span>" + g.items.map(esc).join(" · ") + "</span></div></li>"; }).join(""); },
     contact: function (d) {
       return d.map(function (c) {
