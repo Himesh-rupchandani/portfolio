@@ -30997,7 +30997,7 @@ diffuseColor.rgb *= mix(` + b + ", " + U + ", smoothstep(0.2, 3.4, vWY)) * mix(1
     }
     );
     Qe || ze(ft, .62, .82, 2.25, 3.45, -3.97, 0);
-    let Rt = Array.isArray($n.wallFrames) && $n.wallFrames.length ? $n.wallFrames : Array.isArray($n.journey) && $n.journey.length ? $n.journey : null
+    let Rt = Array.isArray($n.journey) && $n.journey.length ? $n.journey : null
       , X = Array.isArray($n.certs) && $n.certs.length ? $n.certs : null;
     Rt || ze(ft, .95, 1.27, -3.97, 2.95, 2.3, Math.PI / 2);
     let Fe = []
@@ -31784,7 +31784,7 @@ diffuseColor.rgb *= mix(` + b + ", " + U + ", smoothstep(0.2, 3.4, vWY)) * mix(1
     if (Rt) {
         let U = _("#151414", .5, .2)
           , G = $;
-        Rt.slice(0, 5).forEach( (F, K) => {
+        Rt.slice(0, 3).forEach( (F, K) => {
             let B = V(640, 474, z, (et, Le, tt) => {
                 et.fillStyle = "#efeae1",
                 et.fillRect(0, 0, Le, tt),
@@ -31843,7 +31843,6 @@ diffuseColor.rgb *= mix(` + b + ", " + U + ", smoothstep(0.2, 3.4, vWY)) * mix(1
             E.push({
                 pivot: ee,
                 swing: xe,
-                href: F.href || "",
                 phi: (K % 2 ? 1 : -1) * .05,
                 omega: 0,
                 eq: 0,
@@ -33765,7 +33764,7 @@ diffuseColor.rgb *= mix(` + b + ", " + U + ", smoothstep(0.2, 3.4, vWY)) * mix(1
             Bi("skills", .45) || Mt.go(Un.skills);
         else if (U.name === "frame") {
             let F = E[U.userData.frame];
-            F && (F.href && window.open(F.href, "_blank", "noopener"), F.omega += (b.point.z > F.pivot.position.z ? -1 : 1) * 3.2,
+            F && (F.omega += (b.point.z > F.pivot.position.z ? -1 : 1) * 3.2,
             F.awake = !0,
             Mt.clack && Mt.clack(.25, .5))
         } else if (U.name === "cert") {
