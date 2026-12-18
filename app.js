@@ -31442,7 +31442,8 @@ diffuseColor.rgb *= mix(` + b + ", " + U + ", smoothstep(0.2, 3.4, vWY)) * mix(1
     let Tt = .42
       , gt = .84;
     I(N(Tt + .035, gt + .035, .05, .06, 3), rt, 0, .12 + gt / 2, -.04, qe);
-    let un = k(1024, 2048, () => {}
+    let phoneScale = kn ? 2 : Math.min(4, Math.max(3, Math.ceil(devicePixelRatio || 1)))
+      , un = k(512 * phoneScale, 1024 * phoneScale, () => {}
     )
       , $e = new sn({
         map: un,
@@ -32875,7 +32876,7 @@ diffuseColor.rgb *= mix(` + b + ", " + U + ", smoothstep(0.2, 3.4, vWY)) * mix(1
         let h = un.userData.ctx
           , b = 512
           , U = 1024;
-        h.setTransform(2, 0, 0, 2, 0, 0);
+        h.setTransform(phoneScale, 0, 0, phoneScale, 0, 0);
         let G = h.createLinearGradient(0, 0, 0, U);
         G.addColorStop(0, "#26231f"),
         G.addColorStop(1, "#121113"),
