@@ -99,7 +99,7 @@ window.CONTENT = {
   certsTitle: "Certificates & Achievements",
   certsLead: "Recognitions earned through hackathons, competitions and continuous learning.",
   certs: [
-    { issuer: "Atmiya University · ADSC", title: "1st Rank — Code Carnival Season 3 · 36-Hour National-Level Hackathon", date: "7–10 October 2026 · Problem Statement PS-07 · Marwadi University", file: "certs/code-carnival-3.0.pdf" }
+    { issuer: "Atmiya University · ADSC", title: "1st Rank — Code Carnival Season 3 · 36-Hour National-Level Hackathon", date: "7–10 October 2026 · Problem Statement PS-07 · Marwadi University", file: "" }
   ],
 
   // ---- Optional slots (leave empty to hide) ----
