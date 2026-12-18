@@ -95,10 +95,12 @@ window.CONTENT = {
     { year: "2026", kind: "Learning", title: "Computer Vision, Data Science, Advanced AI Development", org: "Ongoing" }
   ],
 
-  // ---- Certificates (pick the best few; each 'file' is an image inside site/certs/) ----
-  certsTitle: "Certificates",
-  certsLead: "Certificates should be added only after providing their names, issuing organizations, and certificate images.",
-  certs: [],
+  // ---- Certificates ----
+  certsTitle: "Certificates & Achievements",
+  certsLead: "Recognitions earned through hackathons, competitions and continuous learning.",
+  certs: [
+    { issuer: "Atmiya University · ADSC", title: "1st Rank — Code Carnival Season 3 · 36-Hour National-Level Hackathon", date: "7–10 October 2026 · Problem Statement PS-07 · Marwadi University", file: "certs/code-carnival-3.0.pdf" }
+  ],
 
   // ---- Optional slots (leave empty to hide) ----
   resume: "resume.pdf",   // the PDF next to index.html (download button in the intro and contact panels)
