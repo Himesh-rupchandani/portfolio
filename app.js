@@ -30997,7 +30997,7 @@ diffuseColor.rgb *= mix(` + b + ", " + U + ", smoothstep(0.2, 3.4, vWY)) * mix(1
     }
     );
     Qe || ze(ft, .62, .82, 2.25, 3.45, -3.97, 0);
-    let Rt = Array.isArray($n.journey) && $n.journey.length ? $n.journey : null
+    let Rt = Array.isArray($n.wallFrames) && $n.wallFrames.length ? $n.wallFrames : null
       , X = Array.isArray($n.certs) && $n.certs.length ? $n.certs : null;
     Rt || ze(ft, .95, 1.27, -3.97, 2.95, 2.3, Math.PI / 2);
     let Fe = []
@@ -31784,7 +31784,7 @@ diffuseColor.rgb *= mix(` + b + ", " + U + ", smoothstep(0.2, 3.4, vWY)) * mix(1
     if (Rt) {
         let U = _("#151414", .5, .2)
           , G = $;
-        Rt.slice(0, 3).forEach( (F, K) => {
+        Rt.slice(0, 2).forEach( (F, K) => {
             let B = V(640, 474, z, (et, Le, tt) => {
                 et.fillStyle = "#efeae1",
                 et.fillRect(0, 0, Le, tt),
@@ -31805,6 +31805,16 @@ diffuseColor.rgb *= mix(` + b + ", " + U + ", smoothstep(0.2, 3.4, vWY)) * mix(1
             }
             )
               , ee = new $t;
+            if (F.image) {
+                let im = new Image;
+                im.onload = () => {
+                    let ctx = B.userData.ctx;
+                    ctx.clearRect(0, 0, 640, 474);
+                    ctx.drawImage(im, 0, 0, 640, 474);
+                    B.needsUpdate = !0;
+                };
+                im.src = F.image;
+            }
             u.add(ee),
             ee.rotation.y = Math.PI / 2;
             let xe = new $t;
@@ -31843,6 +31853,7 @@ diffuseColor.rgb *= mix(` + b + ", " + U + ", smoothstep(0.2, 3.4, vWY)) * mix(1
             E.push({
                 pivot: ee,
                 swing: xe,
+                href: F.href || "",
                 phi: (K % 2 ? 1 : -1) * .05,
                 omega: 0,
                 eq: 0,
@@ -33167,12 +33178,12 @@ diffuseColor.rgb *= mix(` + b + ", " + U + ", smoothstep(0.2, 3.4, vWY)) * mix(1
               , tt = E.length
               , Ht = 3.72
               , _n = .92
-              , It = ps || U > 1;
+              , It = !0;
             E.forEach( (Sn, Ln) => {
-                It ? Sn.pivot.position.set(-3.975, 3.55, Le.target[2] - (Ln - (tt - 1) / 2) * 1.25) : Sn.pivot.position.set(-3.975, Ht + ((tt - 1) / 2 - Ln) * _n, (X ? 3.2 : Le.target[2]) + (Ln % 2 ? .32 : -.32))
+                It ? Sn.pivot.position.set(-3.975, 3.55, Le.target[2] - (Ln - (tt - 1) / 2) * 1.65) : Sn.pivot.position.set(-3.975, Ht + ((tt - 1) / 2 - Ln) * _n, (X ? 3.2 : Le.target[2]) + (Ln % 2 ? .32 : -.32))
             }
             ),
-            Le.W = It ? tt * 1.25 + .5 : 2.1,
+            Le.W = It ? tt * 1.65 + .5 : 2.1,
             Le.H = It ? 1.7 : tt * _n + .75,
             Le.target[1] = It ? 2.95 : Ht - .57,
             Le.target[2] = It || !X ? 2.35 : 3.2,
@@ -33764,7 +33775,7 @@ diffuseColor.rgb *= mix(` + b + ", " + U + ", smoothstep(0.2, 3.4, vWY)) * mix(1
             Bi("skills", .45) || Mt.go(Un.skills);
         else if (U.name === "frame") {
             let F = E[U.userData.frame];
-            F && (F.omega += (b.point.z > F.pivot.position.z ? -1 : 1) * 3.2,
+            F && (F.href && window.open(F.href, "_blank", "noopener"), F.omega += (b.point.z > F.pivot.position.z ? -1 : 1) * 3.2,
             F.awake = !0,
             Mt.clack && Mt.clack(.25, .5))
         } else if (U.name === "cert") {

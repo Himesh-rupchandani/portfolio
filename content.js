@@ -1,3 +1,9 @@
+  // ---- Direct image frames on the 3D wall ----
+  wallFrames: [
+    { kind: "GITHUB", year: "GITHUB", title: "Himesh Rupchandani", org: "Open source · Projects · Contributions", image: "/assets/github-wall.webp", href: "https://github.com/Himesh-rupchandani" },
+    { kind: "LEETCODE", year: "LEETCODE", title: "Himesh Rupchandani", org: "Problem solving · DSA · Coding practice", image: "/assets/leetcode-wall.webp", href: "https://leetcode.com/u/Himesh-rupchandani/" }
+  ],
+
 /* =========================================================
    ALL SITE CONTENT LIVES HERE — edit this file only.
    (No rebuild needed: the 3D scene reads window.CONTENT.)
