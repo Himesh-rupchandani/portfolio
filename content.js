@@ -95,6 +95,15 @@ window.CONTENT = {
     { year: "2026", kind: "Learning", title: "Computer Vision, Data Science, Advanced AI Development", org: "Ongoing" }
   ],
 
+  // ---- 3D wall frames: first three journey milestones plus clickable profiles ----
+  wallFrames: [
+    { year: "2025", kind: "Education", title: "Started B.Tech CSE (AI & DS)", org: "Marwadi University, Gujarat" },
+    { year: "2025–26", kind: "Milestone", title: "Developed AI/ML and software projects", org: "Self-driven development" },
+    { year: "2026", kind: "Hackathon", title: "1st Place – DefectGuard AI (PS-07)", org: "ADSC Code Carnival 3.0 · 36-hour national-level hackathon · Atmiya University, Rajkot" },
+    { kind: "PROFILE", year: "GITHUB", title: "Himesh Rupchandani", org: "Repositories · Open source · Developer projects", href: "https://github.com/Himesh-rupchandani" },
+    { kind: "PROFILE", year: "LEETCODE", title: "Himesh Rupchandani", org: "Problem solving · DSA · Coding consistency", href: "https://leetcode.com/u/Himesh-rupchandani/" }
+  ],
+
   // ---- Certificates ----
   certsTitle: "Certificates & Achievements",
   certsLead: "Recognitions earned through hackathons, competitions and continuous learning.",
